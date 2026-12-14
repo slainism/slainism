@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm slainism 👋
+# Hey, I'm slain 👋
 
 ### Building things, one commit at a time.
 
